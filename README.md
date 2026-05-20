@@ -30,4 +30,8 @@ Which restaurant receives the most food orders through the app?
 On which days do users order the most food?
 Which cities have the highest number of active users ordering through the app?
 
+Screenshot :
+https://github.com/tonpeP/Swggy-Data-Dashboard/blob/main/swggy%20dashboad.png
+
+
 
